@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Premium Ultrabook",
+    "if": ["budget_high", "portable", "long_battery"],
+    "then": "recommend:premium_ultrabook",
+    "priority": 5
+  },
+  {
+    "name": "Budget Ultra-portable",
+    "if": ["budget_high", "portable", "long_battery"],
+    "then": "recommend_premium_ultrabook",
+    "priority": 10
+  },
+  {
+    "name": "Student light office",
+    "if": ["budget_low", "office_only", "portable"],
+    "then": "recommend_budget_ultrabook",
+    "priority": 10
+  },
+  {
+    "name": "Gaming",
+    "if": ["gaming", "budget_medium"],
+    "then": "recommend_midrange_gaming_laptop",
+    "priority": 8
+  },
+  {
+    "name": "Pro gaming",
+    "if": ["gaming", "budget_high"],
+    "then": "recommend_high_end_gaming_laptop",
+    "priority": 9
+  },
+  {
+    "name": "Creative work (portable)",
+    "if": ["creative_work", "portable"],
+    "then": "spec_ram_16_plus",
+    "priority": 5
+  },
+  {
+    "name": "Creative work (display)",
+    "if": ["creative_work", "large_screen"],
+    "then": "spec_display_15_plus_color_accurate",
+    "priority": 5
+  },
+  {
+    "name": "Travel + battery",
+    "if": ["travel_often", "long_battery"],
+    "then": "spec_battery_60wh_plus",
+    "priority": 4
+  },
+  {
+    "name": "OS preference mapping",
+    "if": ["pref_os_macos"],
+    "then": "spec_macos_required",
+    "priority": 7
+  },
+  {
+    "name": "AI acceleration",
+    "if": ["needs_ai_accel"],
+    "then": "spec_gpu_with_tensor_cores",
+    "priority": 6
+  },
+  {
+    "name": "Linux suitability",
+    "if": ["pref_os_linux", "office_only"],
+    "then": "spec_linux_friendly_hw",
+    "priority": 7
+  }
+]
